@@ -588,5 +588,55 @@
   "author": "Ej Afable",
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "underground-river-entrance": {
+  "from": "puerto-princesa-underground-river-guide/9",
+  "alt": "A paddle boat with visitors entering the Underground River cave",
+  "caption": "Paddling into the Underground River, Puerto Princesa",
+  "title": "File:Puerto Princesa Underground River cave with boat 2 (Cabayugan, Puerto Princesa, Palawan; 08-04-2023).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Puerto_Princesa_Underground_River_cave_with_boat_2_(Cabayugan,_Puerto_Princesa,_Palawan;_08-04-2023).jpg",
+  "author": "Patrickroque01",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "underground-river-cave": {
+  "from": "puerto-princesa-underground-river-guide/3",
+  "alt": "Limestone formations reflected in the blue water inside the cave",
+  "caption": "Inside the cave, where the limestone meets the river",
+  "title": "File:Puerto Princesa Subterranean River - PuertoPrincesaSR1760.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Puerto_Princesa_Subterranean_River_-_PuertoPrincesaSR1760.jpg",
+  "author": "lumoplank",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "underground-river-formations": {
+  "from": "puerto-princesa-underground-river-guide/4",
+  "alt": "A tall rock formation lit up inside the dark cave",
+  "caption": "A lamp lights a giant formation deep in the cave",
+  "title": "File:Puerto Princesa Subterranean River - PuertoPrincesaSR1755.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Puerto_Princesa_Subterranean_River_-_PuertoPrincesaSR1755.jpg",
+  "author": "lumoplank",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "sabang-beach": {
+  "from": "puerto-princesa-underground-river-guide/6",
+  "alt": "Sabang beach with flags and mountains across the bay",
+  "caption": "Sabang beach, the village at the gateway to the river",
+  "title": "File:Sabang Beach 2, Palawan, Philippines.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sabang_Beach_2,_Palawan,_Philippines.jpg",
+  "author": "Vyacheslav Argenberg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "honda-bay-pier": {
+  "from": "puerto-princesa-underground-river-guide/7",
+  "alt": "A long pier over clear water at Luli Island in Honda Bay",
+  "caption": "Luli Island in Honda Bay, a short trip from the city",
+  "title": "File:Luli Island, Honda Bay, Palawan, Philippines.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Luli_Island,_Honda_Bay,_Palawan,_Philippines.jpg",
+  "author": "mendhak",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
  }
 }
