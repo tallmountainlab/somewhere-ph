@@ -638,5 +638,55 @@
   "author": "mendhak",
   "license": "CC BY-SA 2.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "mayon-cagsawa": {
+  "from": "mayon-volcano-donsol-guide/1",
+  "alt": "The Cagsawa bell tower with Mayon Volcano behind it",
+  "caption": "The Cagsawa bell tower and Mayon, the classic Bicol postcard",
+  "title": "File:Mayon Volcano & Cagsawa Church, Daraga, Albay, Dec 2025 (1).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mayon_Volcano_%26_Cagsawa_Church,_Daraga,_Albay,_Dec_2025_(1).jpg",
+  "author": "Ralff Nestor Nacor",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "mayon-legazpi-bay": {
+  "from": "mayon-volcano-donsol-guide/4",
+  "alt": "Mayon Volcano's perfect cone rising above Legazpi and the bay",
+  "caption": "Mayon's near-perfect cone, seen across the water from Legazpi",
+  "title": "File:Mayon Volcano and the Sleeping Lion.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mayon_Volcano_and_the_Sleeping_Lion.jpg",
+  "author": "Chrizluminario",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "cagsawa-tower": {
+  "from": "mayon-volcano-donsol-guide/6",
+  "alt": "The ruined stone bell tower of Cagsawa church",
+  "caption": "All that is easy to see of the Cagsawa church, buried in 1814",
+  "title": "File:Ruins of Cagsawa.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ruins_of_Cagsawa.jpg",
+  "author": "Helen Hernandez Asuro",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "mayon-eruption": {
+  "from": "mayon-volcano-donsol-guide/3",
+  "alt": "An ash cloud rising from Mayon Volcano",
+  "caption": "Mayon erupting, a reminder to check the alert level before you go",
+  "title": "File:Mayon Volcano eruption at Daraga Church.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mayon_Volcano_eruption_at_Daraga_Church.jpg",
+  "author": "Jaycee Esmeria",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "lignon-hill": {
+  "from": "mayon-volcano-donsol-guide/8",
+  "alt": "Lignon Hill rising above a river in Legazpi",
+  "caption": "Lignon Hill in Legazpi, a favorite viewpoint over the city",
+  "title": "File:Lignon Hill view from Rawis (Legazpi, Albay; 04-11-2024).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lignon_Hill_view_from_Rawis_(Legazpi,_Albay;_04-11-2024).jpg",
+  "author": "Patrickroque01",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
  }
 }
