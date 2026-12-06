@@ -1,19 +1,7 @@
 {
  "source": "cloudflare",
- "updated": "2026-11-29",
+ "updated": "2026-12-06",
  "days": [
-  {
-   "date": "2026-11-04",
-   "page_views": 203,
-   "requests": 2992,
-   "unique_visitors": 88
-  },
-  {
-   "date": "2026-11-05",
-   "page_views": 52,
-   "requests": 926,
-   "unique_visitors": 56
-  },
   {
    "date": "2026-11-06",
    "page_views": 113,
@@ -154,9 +142,51 @@
   },
   {
    "date": "2026-11-29",
-   "page_views": 19,
-   "requests": 155,
-   "unique_visitors": 40
+   "page_views": 52,
+   "requests": 716,
+   "unique_visitors": 86
+  },
+  {
+   "date": "2026-11-30",
+   "page_views": 45,
+   "requests": 1866,
+   "unique_visitors": 89
+  },
+  {
+   "date": "2026-12-01",
+   "page_views": 61,
+   "requests": 117,
+   "unique_visitors": 85
+  },
+  {
+   "date": "2026-12-02",
+   "page_views": 74,
+   "requests": 348,
+   "unique_visitors": 120
+  },
+  {
+   "date": "2026-12-03",
+   "page_views": 91,
+   "requests": 293,
+   "unique_visitors": 121
+  },
+  {
+   "date": "2026-12-04",
+   "page_views": 116,
+   "requests": 2603,
+   "unique_visitors": 99
+  },
+  {
+   "date": "2026-12-05",
+   "page_views": 68,
+   "requests": 2410,
+   "unique_visitors": 108
+  },
+  {
+   "date": "2026-12-06",
+   "page_views": 31,
+   "requests": 62,
+   "unique_visitors": 42
   }
  ]
 }
