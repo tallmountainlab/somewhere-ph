@@ -688,5 +688,55 @@
   "author": "Patrickroque01",
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "baguio-burnham-lake": {
+  "from": "baguio-city-guide/2",
+  "alt": "Rowboats and swan boats on the lake at Burnham Park, Baguio",
+  "caption": "Rowing on the lake at Burnham Park, a Baguio tradition",
+  "title": "File:Burnham Park Lake Philippines.jpeg",
+  "page": "https://commons.wikimedia.org/wiki/File:Burnham_Park_Lake_Philippines.jpeg",
+  "author": "Hariboneagle927",
+  "license": "Public domain",
+  "license_url": ""
+ },
+ "session-road-fog": {
+  "from": "baguio-city-guide/3",
+  "alt": "Fog over Session Road in Baguio with shops and traffic",
+  "caption": "Fog rolling down Session Road",
+  "title": "File:Session Road (Foggy), Baguio, Jul 2025.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Session_Road_(Foggy),_Baguio,_Jul_2025.jpg",
+  "author": "Ralff Nestor Nacor",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "baguio-pines-view": {
+  "from": "baguio-city-guide/1",
+  "alt": "Pine trees and Burnham Park seen from Baguio City Hall",
+  "caption": "Pines and Burnham Park from City Hall",
+  "title": "File:Burnham Park view from city hall (Baguio City; 02-25-2024).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Burnham_Park_view_from_city_hall_(Baguio_City;_02-25-2024).jpg",
+  "author": "Patrickroque01",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "la-trinidad-strawberry-farm": {
+  "from": "baguio-city-guide/9",
+  "alt": "Rows of strawberry plants at a farm in La Trinidad, Benguet",
+  "caption": "The strawberry farms of La Trinidad, just outside Baguio",
+  "title": "File:2025-01-04 - Strawberry farms in La Trinidad, Benguet.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:2025-01-04_-_Strawberry_farms_in_La_Trinidad,_Benguet.jpg",
+  "author": "EyeTrick",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "la-trinidad-giant-strawberry": {
+  "from": "baguio-city-guide/10",
+  "alt": "A giant strawberry statue at the La Trinidad strawberry farm",
+  "caption": "The giant strawberry at the La Trinidad farm",
+  "title": "File:Strawberry Farm (2), La Trinidad, Benguet, March 2023.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Strawberry_Farm_(2),_La_Trinidad,_Benguet,_March_2023.jpg",
+  "author": "Ralff Nestor Nacor",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
  }
 }
