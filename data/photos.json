@@ -738,5 +738,55 @@
   "author": "Ralff Nestor Nacor",
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "camiguin-sunken-cemetery": {
+  "from": "camiguin-island-guide/1",
+  "alt": "The Sunken Cemetery cross silhouetted at sunset in Camiguin",
+  "caption": "Sunset over the Sunken Cemetery cross, Camiguin",
+  "title": "File:Sunken Cemetery 2 - Camiguin.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sunken_Cemetery_2_-_Camiguin.jpg",
+  "author": "Edwin Juen Jr.",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "camiguin-white-island": {
+  "from": "camiguin-island-guide/6",
+  "alt": "White Island sandbar with Camiguin's volcanoes behind it",
+  "caption": "White Island, with the volcanoes of Camiguin behind",
+  "title": "File:Timpoong and Hibok-Hibok Natural Monument in Camiguin - Allan Jay Quesada.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Timpoong_and_Hibok-Hibok_Natural_Monument_in_Camiguin_-_Allan_Jay_Quesada.jpg",
+  "author": "Allan Jay Quesada",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "katibawasan-falls": {
+  "from": "camiguin-island-guide/5",
+  "alt": "Katibawasan Falls dropping into a jungle pool",
+  "caption": "Katibawasan Falls, a cool stop on a hot day",
+  "title": "File:Katibawasan Falls, Camiguin.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Katibawasan_Falls,_Camiguin.JPG",
+  "author": "Yojrel",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "sunken-cemetery-cross": {
+  "from": "camiguin-island-guide/2",
+  "alt": "The white cross marking the Sunken Cemetery in blue water",
+  "caption": "The cross that marks the old cemetery, lost to the sea in the 1870s",
+  "title": "File:Sunken cemetery Camiguin.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sunken_cemetery_Camiguin.jpg",
+  "author": "Wolfgang Hägele",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "white-island-hibok-hibok": {
+  "from": "camiguin-island-guide/9",
+  "alt": "Mount Hibok-Hibok seen across clear water from White Island",
+  "caption": "Mount Hibok-Hibok from the sands of White Island",
+  "title": "File:Hibok Hibok volcano and Camiguin volcano.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Hibok_Hibok_volcano_and_Camiguin_volcano.jpg",
+  "author": "Wolfgang Hägele",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
  }
 }
