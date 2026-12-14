@@ -1,55 +1,7 @@
 {
  "source": "cloudflare",
- "updated": "2026-12-06",
+ "updated": "2026-12-14",
  "days": [
-  {
-   "date": "2026-11-06",
-   "page_views": 113,
-   "requests": 1264,
-   "unique_visitors": 43
-  },
-  {
-   "date": "2026-11-07",
-   "page_views": 15,
-   "requests": 640,
-   "unique_visitors": 25
-  },
-  {
-   "date": "2026-11-08",
-   "page_views": 20,
-   "requests": 691,
-   "unique_visitors": 71
-  },
-  {
-   "date": "2026-11-09",
-   "page_views": 22,
-   "requests": 469,
-   "unique_visitors": 39
-  },
-  {
-   "date": "2026-11-10",
-   "page_views": 17,
-   "requests": 607,
-   "unique_visitors": 28
-  },
-  {
-   "date": "2026-11-11",
-   "page_views": 29,
-   "requests": 606,
-   "unique_visitors": 46
-  },
-  {
-   "date": "2026-11-12",
-   "page_views": 39,
-   "requests": 629,
-   "unique_visitors": 59
-  },
-  {
-   "date": "2026-11-13",
-   "page_views": 26,
-   "requests": 3093,
-   "unique_visitors": 26
-  },
   {
    "date": "2026-11-14",
    "page_views": 35,
@@ -184,9 +136,57 @@
   },
   {
    "date": "2026-12-06",
-   "page_views": 31,
-   "requests": 62,
-   "unique_visitors": 42
+   "page_views": 53,
+   "requests": 260,
+   "unique_visitors": 121
+  },
+  {
+   "date": "2026-12-07",
+   "page_views": 33,
+   "requests": 824,
+   "unique_visitors": 70
+  },
+  {
+   "date": "2026-12-08",
+   "page_views": 71,
+   "requests": 220,
+   "unique_visitors": 102
+  },
+  {
+   "date": "2026-12-09",
+   "page_views": 60,
+   "requests": 374,
+   "unique_visitors": 125
+  },
+  {
+   "date": "2026-12-10",
+   "page_views": 111,
+   "requests": 298,
+   "unique_visitors": 157
+  },
+  {
+   "date": "2026-12-11",
+   "page_views": 132,
+   "requests": 1624,
+   "unique_visitors": 401
+  },
+  {
+   "date": "2026-12-12",
+   "page_views": 125,
+   "requests": 1104,
+   "unique_visitors": 404
+  },
+  {
+   "date": "2026-12-13",
+   "page_views": 81,
+   "requests": 1556,
+   "unique_visitors": 343
+  },
+  {
+   "date": "2026-12-14",
+   "page_views": 0,
+   "requests": 19,
+   "unique_visitors": 17
   }
  ]
 }
