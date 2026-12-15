@@ -788,5 +788,35 @@
   "author": "Wolfgang Hägele",
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "sagada-hanging-coffins": {
+  "from": "sagada-travel-guide/3",
+  "alt": "Wooden hanging coffins on a limestone cliff in Sagada",
+  "caption": "The hanging coffins of Sagada, a living burial tradition",
+  "title": "File:Hanging Coffins of Sagada, Mountain Province.JPG",
+  "page": "https://commons.wikimedia.org/wiki/File:Hanging_Coffins_of_Sagada,_Mountain_Province.JPG",
+  "author": "Aldrin J. Garces",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "sagada-rice-terraces": {
+  "from": "sagada-travel-guide/1",
+  "alt": "Green rice terraces below the mountains of Sagada",
+  "caption": "Rice terraces below the mountains, on the way to Bomod-ok Falls",
+  "title": "File:Sagada Rice Terraces 2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sagada_Rice_Terraces_2.jpg",
+  "author": "Philip Nalangan",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "lumiang-cave": {
+  "from": "sagada-travel-guide/2",
+  "alt": "Light falling into the mouth of Lumiang Cave",
+  "caption": "Light at the mouth of Lumiang Cave, start of the cave connection",
+  "title": "File:Lumiang Cave Sagada Philippines 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Lumiang_Cave_Sagada_Philippines_1.jpg",
+  "author": "Philip Nalangan",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
  }
 }
