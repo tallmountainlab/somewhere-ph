@@ -818,5 +818,25 @@
   "author": "Philip Nalangan",
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "apo-island": {
+  "from": "dumaguete-apo-island-guide/2",
+  "alt": "The green hills and beach of Apo Island from the sea",
+  "caption": "Apo Island, a short boat ride from Dumaguete",
+  "title": "File:Apo Island east.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Apo_Island_east.jpg",
+  "author": "Mike Gonzalez",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "apo-island-turtle": {
+  "from": "dumaguete-apo-island-guide/1",
+  "alt": "A green sea turtle swimming over the reef at Apo Island",
+  "caption": "A sea turtle at Apo Island",
+  "title": "File:Sea Turtle in Apo Island.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sea_Turtle_in_Apo_Island.jpg",
+  "author": "Anna Varona",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0"
  }
 }
