@@ -838,5 +838,55 @@
   "author": "Anna Varona",
   "license": "CC BY 4.0",
   "license_url": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "puerto-galera-bay": {
+  "from": "puerto-galera-guide/6",
+  "alt": "A quiet beach and green hills around Puerto Galera bay",
+  "caption": "Puerto Galera's sheltered bay, the \"port of the galleons\"",
+  "title": "File:View of Puerto Galera Bay from Casalay Resort.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:View_of_Puerto_Galera_Bay_from_Casalay_Resort.jpg",
+  "author": "TheFrirish",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "white-beach-puerto-galera": {
+  "from": "puerto-galera-guide/1",
+  "alt": "Busy White Beach in Puerto Galera seen from above",
+  "caption": "White Beach on a busy summer day",
+  "title": "File:PH - Puerto Galera - White Beach 2.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:PH_-_Puerto_Galera_-_White_Beach_2.jpg",
+  "author": "Eugene Alvin Villar",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "sabang-puerto-galera": {
+  "from": "puerto-galera-guide/3",
+  "alt": "Bancas moored off Sabang below hillside houses",
+  "caption": "Sabang, the diving village of Puerto Galera",
+  "title": "File:Sabang - Puerto Galera - la Spiaggia - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Sabang_-_Puerto_Galera_-_la_Spiaggia_-_panoramio.jpg",
+  "author": "Andrea Albini",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "tamaraw-falls": {
+  "from": "puerto-galera-guide/7",
+  "alt": "Tamaraw Falls cascading down rocks beside the road",
+  "caption": "Tamaraw Falls, a roadside waterfall inland",
+  "title": "File:Tamaraw Falls, Puerto Galera.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Tamaraw_Falls,_Puerto_Galera.jpg",
+  "author": "ChadsVlog",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0"
+ },
+ "sabang-sunset": {
+  "from": "puerto-galera-guide/4",
+  "alt": "Outrigger boats on calm water at sunset in Sabang",
+  "caption": "Bancas at rest in the evening light",
+  "title": "File:Puerto Galera - Sabang beach - panoramio.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Puerto_Galera_-_Sabang_beach_-_panoramio.jpg",
+  "author": "Andrea Albini",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
  }
 }
