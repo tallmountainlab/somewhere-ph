@@ -888,5 +888,55 @@
   "author": "Andrea Albini",
   "license": "CC BY-SA 3.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "bangui-windmills": {
+  "from": "ilocos-norte-guide/1",
+  "alt": "Aerial view of the Bangui windmills along the Ilocos coast",
+  "caption": "The Bangui windmills lining the beach in Ilocos Norte",
+  "title": "File:Ilocos Norte Bangui Windmills LVS.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ilocos_Norte_Bangui_Windmills_LVS.jpg",
+  "author": "Luke Vlog Series",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0"
+ },
+ "la-paz-sand-dunes": {
+  "from": "ilocos-norte-guide/3",
+  "alt": "4x4 jeeps driving over the La Paz sand dunes near Laoag",
+  "caption": "Riding the La Paz sand dunes near Laoag",
+  "title": "File:4x4 riders at La Paz Sand Dunes, Laoag, 2015.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:4x4_riders_at_La_Paz_Sand_Dunes,_Laoag,_2015.jpg",
+  "author": "Luzviminda7641",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "cape-bojeador-lighthouse": {
+  "from": "ilocos-norte-guide/5",
+  "alt": "The brick Cape Bojeador Lighthouse on a hill in Burgos",
+  "caption": "Cape Bojeador Lighthouse, first lit in 1892",
+  "title": "File:Cape Bojeador Lighthouse 2012-09-09 23-09-51.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cape_Bojeador_Lighthouse_2012-09-09_23-09-51.jpg",
+  "author": "jacapph",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "kapurpurawan-rock": {
+  "from": "ilocos-norte-guide/8",
+  "alt": "White limestone formations shaped by wind and waves at Kapurpurawan",
+  "caption": "The Kapurpurawan rock formation in Burgos",
+  "title": "File:Kapurpurawan Rock Formation Medium shot 2021.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Kapurpurawan_Rock_Formation_Medium_shot_2021.jpg",
+  "author": "Luzviminda7641",
+  "license": "CC0",
+  "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+ },
+ "pagudpud-blue-lagoon": {
+  "from": "ilocos-norte-guide/10",
+  "alt": "White sand and clear water at Blue Lagoon, Pagudpud",
+  "caption": "Blue Lagoon in Pagudpud, at the northern tip of Luzon",
+  "title": "File:Pagudpud Beach Blue Lagoon.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Pagudpud_Beach_Blue_Lagoon.jpg",
+  "author": "Jesstine Co",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
  }
 }
