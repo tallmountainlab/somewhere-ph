@@ -938,5 +938,45 @@
   "author": "Jesstine Co",
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "philippine-eagle": {
+  "from": "davao-samal-island-guide/3",
+  "alt": "A Philippine eagle perched on a post at the Philippine Eagle Center",
+  "caption": "A Philippine eagle at the Philippine Eagle Center near Davao",
+  "title": "File:Philippine Eagle at the Philippine Eagle Center 001.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Philippine_Eagle_at_the_Philippine_Eagle_Center_001.jpg",
+  "author": "RoyKabanlit",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "kadayawan-festival": {
+  "from": "davao-samal-island-guide/7",
+  "alt": "Dancers in colorful costumes at the Kadayawan Festival",
+  "caption": "Street dancing at the Kadayawan Festival",
+  "title": "File:Indak Boy Kadayawan Festival 1.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Indak_Boy_Kadayawan_Festival_1.jpg",
+  "author": "Fpj455",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "davao-durian": {
+  "from": "davao-samal-island-guide/8",
+  "alt": "A basket of ripe durian fruit in Davao",
+  "caption": "Davao durian, loved and feared in equal measure",
+  "title": "File:Ripe Davao Durian in a basket.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Ripe_Davao_Durian_in_a_basket.jpg",
+  "author": "MadayawDavao",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "peoples-park-davao": {
+  "from": "davao-samal-island-guide/5",
+  "alt": "Trees and paths in People's Park, Davao City, at dusk",
+  "caption": "Evening in People's Park, Davao City",
+  "title": "File:People's Park Davao (4621404876).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:People%27s_Park_Davao_(4621404876).jpg",
+  "author": "Constantine Agustin",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
  }
 }
