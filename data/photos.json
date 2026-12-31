@@ -978,5 +978,55 @@
   "author": "Constantine Agustin",
   "license": "CC BY-SA 2.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/2.0"
+ },
+ "miagao-church": {
+  "from": "iloilo-guimaras-guide/2",
+  "alt": "The sandstone facade and bell tower of Miagao Church",
+  "caption": "Miagao Church, a UNESCO World Heritage baroque church",
+  "title": "File:Miagao Church.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Miagao_Church.jpg",
+  "author": "Alienscream",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+ },
+ "molo-church": {
+  "from": "iloilo-guimaras-guide/4",
+  "alt": "The twin red-roofed towers of Molo Church in Iloilo City",
+  "caption": "Molo Church, with its rows of female saints inside",
+  "title": "File:Molo Church Iloilo City 3.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Molo_Church_Iloilo_City_3.jpg",
+  "author": "Philip Nalangan",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0"
+ },
+ "calle-real-iloilo": {
+  "from": "iloilo-guimaras-guide/5",
+  "alt": "A restored heritage building on Calle Real in Iloilo City",
+  "caption": "A restored building on Calle Real, from the sugar boom years",
+  "title": "File:Villanueva Building (Calle Real) in Iloilo City.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Villanueva_Building_(Calle_Real)_in_Iloilo_City.jpg",
+  "author": "Johngaje92",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "iloilo-esplanade": {
+  "from": "iloilo-guimaras-guide/7",
+  "alt": "Sunrise over the Iloilo River from the esplanade",
+  "caption": "Sunrise on the Iloilo River Esplanade",
+  "title": "File:Iloilo River Esplanade Sunrise.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Iloilo_River_Esplanade_Sunrise.jpg",
+  "author": "Johngaje92",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+ },
+ "guimaras-strait": {
+  "from": "iloilo-guimaras-guide/10",
+  "alt": "A boat crossing the strait with Guimaras Island on the horizon",
+  "caption": "Looking across the strait to Guimaras",
+  "title": "File:View of Guimaras Island (Buenavista), Sep 2026 (2).jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:View_of_Guimaras_Island_(Buenavista),_Sep_2026_(2).jpg",
+  "author": "Ralff Nestor Nacor",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
  }
 }
